@@ -1,0 +1,1 @@
+Welcome to the rustc_codegen_gcc wiki!
