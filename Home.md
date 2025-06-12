@@ -5,6 +5,7 @@ This page shows an overview of the platforms where Rust code were compiled.
 
 ## SuperH
 
+ * https://dreamcast.rs/
  * https://github.com/rust-lang/rustc_codegen_gcc/issues/265#issuecomment-1608532108
  * https://github.com/Heath123/rust-casio-docker/blob/main/Dockerfile
 
